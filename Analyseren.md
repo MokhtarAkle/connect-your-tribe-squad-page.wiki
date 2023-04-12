@@ -12,8 +12,8 @@ Om een idee te krijgen van de beschikbare opties voor het sorteren van data zijn
   
 ![image](https://user-images.githubusercontent.com/45001009/231323525-9c3ad276-100e-462e-864d-bec5fd9189e5.png)
 
-Ik ben deze layouts gaan schetsen en ben zelf met wat andere ideëen gekomen.
 
-**Schetsen:**
+**Steam**
   
-![213](https://user-images.githubusercontent.com/45001009/221160415-cac294c0-6b69-406d-b21e-e464f1f0baa9.jpg)
+![image](https://user-images.githubusercontent.com/45001009/231325262-b2c85761-43e6-4be6-91a7-8ba2f4e58c8f.png)
+
