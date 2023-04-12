@@ -1,3 +1,7 @@
+## Retrospect
+  
+Tijdens de retrospect van sprint 7 hebben we als team elkaar feedback gegeven op onze werkwijze in de sprint aangezien we gezamenlijk samen zijn gekomen om 1 squad pagina op te leveren. We hebben niet veel samengewerkt maar we hebben wel waardevol feedback gekregen en gegeven.
+
 Feedback van Amir:
 
 Wat vind je van mijn teamwork: Stimuleert teamleden om beter te werken en geeft goede feedback.
