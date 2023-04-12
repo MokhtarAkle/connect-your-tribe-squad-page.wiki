@@ -1,0 +1,1 @@
+Het integreren van deze website bestond uit de pagina online zetten op cyclic wat gelukkig een eenvoudig 1-klik proces is.
